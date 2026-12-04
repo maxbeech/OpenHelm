@@ -1,15 +1,15 @@
 {
-  "version": "2.5.41",
-  "notes": "See https://github.com/maxbeech/OpenHelm/releases/tag/v2.5.41 for details.",
-  "pub_date": "2026-12-04T09:07:31Z",
+  "version": "2.5.43",
+  "notes": "See https://github.com/maxbeech/OpenHelm/releases/tag/v2.5.43 for details.",
+  "pub_date": "2026-12-04T12:26:48Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdmRDWStmcTRoU3ZTVnY0TkRGcllud1NtQjFTOHF4cVhFYnNkc0ZXeThvNXl5K2dGa3hhNFY4ZFpMc3BLVmFYMUNmNGVFS21Mckl3NXoweHd6TWdRR0NBWFkrcUF1c2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzY5NTMyCWZpbGU6T3BlbkhlbG0uYXBwLnRhci5negpRKzZyNmJvd05jMVl5dk82YitoSFZZRjZwdno1QmpaNGVKQ3NhZnlFYWx2TVJZZVVKaEptdjU1bE5hMnFJWjhRRllRM3BDWU9Vc1ZrN0dUNk55clBDUT09Cg==",
-      "url": "https://github.com/maxbeech/OpenHelm/releases/download/v2.5.41/OpenHelm_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdmRDWStmcTRoU2tXM3llSWtnemtlOXcwMDJrRjJyNWVHTndvRW11QWpLd3dSeXY4VFlqcWZTWlFZaS82ZDRGbjUrc1dBN2VsNWlWSDc2TVNkQWlyOSs0NzZxU2FmUkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzg1MDI3CWZpbGU6T3BlbkhlbG0uYXBwLnRhci5negphRDNtWFZ6TEJoWlhGM1IwR2g0YjNpU1VrRjMrZVhrdU9oU1hpVTFNWWhwSFJJWjBiR1JDOGFEVzdTeG9ybktZUFRhNFRLdnR6blI5VVJwQURUaXdDdz09Cg==",
+      "url": "https://github.com/maxbeech/OpenHelm/releases/download/v2.5.43/OpenHelm_aarch64.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdmRDWStmcTRoU21hTW02Ni9TSFdRTEJHbmZrZEVXdUhKMjdjOVVrd3F5OVcvYVNJVEhBN2pZS3RGWUFHVmtJcVRrYkRXc3F4eGJyRHdXVUQrQjNneVVHQm84THdibEFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzY4NDgxCWZpbGU6T3BlbkhlbG0uYXBwLnRhci5nego0RDgzM3dxSFJZRkJzRTNQQkZzRU1FTUFFbzNBYVUzRTdkZzRubmJyZmROSXpDZ2dDQjc5OGlxaDVydE1IblRpTnIwUDgvWERNSUx5RCs5cEVhVjlBUT09Cg==",
-      "url": "https://github.com/maxbeech/OpenHelm/releases/download/v2.5.41/OpenHelm_x64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdmRDWStmcTRoU2xrUnFsRk5UOTA2UGVIR2psME9xSnNBdW1QVlhnM2huK3lpTm4zekF5VlVKQVdXM1pmUHl0dDZKZ1ArN0tpMWJXdjV0YVV4cDFuNG90U2I2S2REbmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzgyMDM2CWZpbGU6T3BlbkhlbG0uYXBwLnRhci5negpiVGg2TTVRZmdLeGVDS1N3K1p6UjhrSzMvb3IwUEN3aGNxQVRFeG92UGluTlFrUU1yUlYxeW5kRXVreU1wdlJpR3BrWlQ4aXI0Z1U4UjZpL2dZVU9DZz09Cg==",
+      "url": "https://github.com/maxbeech/OpenHelm/releases/download/v2.5.43/OpenHelm_x64.app.tar.gz"
     }
   }
 }
